@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">QuickTodo</string>
+    <string name="tasks">Tasks</string>
+    <string name="addTasks">addTasks</string>
+    <string name="quick_todo">Quick Todo</string>
+    <string name="design_by_n_deepak">Design By\n Deepak</string>
+    <string name="this_is_a_sample_task_inside_the_application">This is a sample task inside the application.</string>
+    <string name="new_task">New Task</string>
+    <string name="save">Save</string>
+</resources>
